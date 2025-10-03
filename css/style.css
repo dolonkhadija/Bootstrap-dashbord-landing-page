@@ -1,0 +1,315 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    font-family: "Montserrat", sans-serif;
+    background-color: #0d1b2a;
+  
+}
+
+.header-section{
+  width: 100%;
+  height: 100vh;
+  background: url(../img/game.webp) no-repeat center/ cover;
+  position: relative;
+ 
+}
+.nav-item .nav-link{
+  margin-left: 20px;
+  color: #ffffff;
+
+
+}
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #d63384 ;
+  border-bottom: 1px solid #d63384;
+}
+.btn-primary-custom {
+  background-color: #d63384;
+  border-color: #d63384;
+  color: #FFFFFF;
+  padding: 10px 100px;
+  border-radius: 25px;
+}
+
+.btn-primary-custom:hover {
+  background-color: #b82e70;
+  border-color: #b82e70;
+}
+.hero-content{
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+text-align: center;
+
+}
+.section2{
+  padding: 100px 0;
+}
+.box{
+  width: 200px;
+  height: 300px;
+}
+.box2{
+  width: 800px;
+  height: 300px;
+}
+.container .mt-n5{
+  margin-top: -150px;      
+  position: relative;    
+  z-index: 2;         
+}
+.container .mt-n5 img{
+  border-radius: 20px;
+}
+ /* 22222222 */
+ .main-section
+ {
+  padding: 100px 0;
+  background-color: #0d1b2a;
+
+ }
+ .lead{
+  color: #ffffff;
+ }
+/* 3333333 */
+.work-section {
+  padding:100px 0;
+  background-color: #111827;
+}
+
+/* Masonry-style CSS Column */
+.work-section .grid {
+  column-count: 3;
+  column-gap: 20px;
+}
+
+.work-section .grid-item {
+  display: inline-block;
+  width: 100%;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: visible;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.work-section .grid-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.3s, box-shadow 0.3s ease;
+}
+
+.work-section .grid-item:hover img {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.9);
+}
+
+/* Overlay */
+.grid-item .overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  color: #fff;
+  background-color: #d63384;
+   /* pointer-events: none; overlay ক্লিক নেবে না  */
+}
+
+.grid-item:hover .overlay {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+  pointer-events: auto; /* hover হলে clickable হবে */
+}
+
+.grid-item .overlay h5 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.grid-item .overlay a.btn {
+  font-size: 0.9rem;
+}
+/* 444444444 */
+.viddeo-section{
+  padding: 100px 0;
+  background-color: #0f172a;
+}
+
+.small-card{
+  background-color: #0d1b2a;
+  color: #FFFFFF;
+ 
+}
+/* 555555 */
+.logo-section{
+  padding: 80px 0;
+}
+/* 666666 */
+.pricing-section{
+  padding: 100px 0;
+
+}
+.box1 {
+  width: 300px;
+  height: 450px;
+background: linear-gradient(to bottom, #93c5fd, #1e3a8a);
+/* হালকা আকাশি → গাঢ় নীল */
+  display: flex; 
+  flex-direction: column; 
+  justify-content: end; 
+  border-radius: 10px;
+}
+.box2 {
+  width: 300px;
+  height: 450px;
+background: linear-gradient(to bottom, #c084fc, #6d28d9);
+/* হালকা বেগুনি → গাঢ় পার্পল */
+
+  display: flex; 
+  flex-direction: column; 
+  justify-content: end; 
+  border-radius: 10px;
+}
+.box3 {
+  width: 300px;
+  height: 450px;
+background: linear-gradient(to bottom, #f9a8d4, #be185d);
+  display: flex; 
+  flex-direction: column; 
+  justify-content: end; 
+  border-radius: 10px;
+}
+/* footer */
+.footer-section{
+  background-color: #0d1b2a;
+}
+.btn-primary-custom2{
+  background-color: #d63384;
+  border-color: #d63384;
+  color: #FFFFFF;
+ 
+  border-radius: 25px;
+}
+
+    .footer-links a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-left: 20px;
+      transition: color 0.3s ease;
+    }
+    .footer-links a:hover {
+      color: #be185d;
+    }
+    .footer-social-icons a {
+      color: #ffffff;
+      font-size: 1.5rem;
+      margin-left: 15px;
+      transition: color 0.3s ease;
+    }
+    .footer-social-icons a:hover {
+      color: #be185d;
+    }
+    .footer-line {
+      border-top: 1px solid #fff; /* A slightly lighter line */
+      margin: 2rem 0;
+    }
+    /* animation */
+    /* Basic animation styles */
+.fade-in-left, .fade-in-right {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: all 1s ease-out;
+}
+
+.fade-in-right {
+  transform: translateX(-50px);
+}
+
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease-out;
+}
+
+.show {
+  opacity: 1;
+  transform: translateX(0) translateY(0);
+}
+.hero-content-wrapper {
+  position: relative;
+  transition: top 0.3s ease; 
+}
+.menu-open .hero-content-wrapper {
+  top: 150px; 
+}
+
+   
+/* For mobile devices (up to 768px wide) */
+@media (max-width: 768px) {
+   .main-section
+{
+  padding: 40px 0;
+
+ }
+ 
+}
+@media (max-width: 576px) {
+
+  .header-section .container {
+    position: static;
+    transform: none;
+    padding: 20px 15px 40px; /* উপরে space দিয়ে text নীচে নামিয়ে আনো */
+  }
+  .container .mt-n5{
+  margin-top: 5px; 
+}
+ .work-section .grid {
+    column-count: 1;
+  }
+ .main-section
+{
+  padding: 30px 0;
+
+ }
+   
+}
+    
+/* Mobile menu open হলে background ও z-index দিন */
+@media (max-width: 991px) {
+  /* Collapse div সবসময় background রাখবে */
+  .navbar-collapse {
+    background-color: rgba(0,0,0,0.95);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    z-index: 1050;
+    padding: 1rem 0;
+    transition: height 0.3s ease; /* background delay কমাবে */
+    overflow: hidden;
+    
+  }
+
+  .navbar-collapse .nav-link {
+    color: #fff;
+    padding: 0.5rem 1rem;
+  }
+    .navbar-nav .nav-item .nav-link {
+    display: inline-block; /* block থেকে inline-block */
+    text-align: left; /* চাইলে adjust করো */
+  }
+  .overlay{
+    display: none;
+  }
+}
+
